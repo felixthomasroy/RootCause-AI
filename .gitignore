@@ -1,0 +1,54 @@
+
+# API keys and secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# React and Vite
+node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/.env
+frontend/.env.local
+
+# Local databases
+storage/qdrant/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# AI models and caches
+.cache/
+*.safetensors
+*.onnx
+*.pt
+*.pth
+*.bin
+
+# Temporary and backup files
+backups/
+*.tmp
+*.log
+requirements-full.txt
+
+# Temporary development scripts
+test_agent.py
+test_progress.py
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
